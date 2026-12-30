@@ -1,5 +1,13 @@
 # assistant-ui
 
+## 0.0.148
+
+### Patch Changes
+
+- [#11983](https://github.com/assistant-ui/assistant-ui/pull/11983) [`c6c05dc`](https://github.com/assistant-ui/assistant-ui/commit/c6c05dc5812fbda4c0acb6af3a122e4fc6f50ac8) - Keep code blocks left-to-right in the cloud-harness starter, so trailing punctuation stays at the end of each line on right-to-left pages. ([@PohTeyToe](https://github.com/PohTeyToe))
+- Updated dependencies [[`59f9745`](https://github.com/assistant-ui/assistant-ui/commit/59f97455da28fe42a7017ba0f3f2b8e39d159306)]:
+  - setup-agent@0.2.8
+
 ## 0.0.147
 
 ### Patch Changes

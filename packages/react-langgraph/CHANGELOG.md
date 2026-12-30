@@ -1,5 +1,13 @@
 # @assistant-ui/react-langgraph
 
+## 0.14.49
+
+### Patch Changes
+
+- [#12038](https://github.com/assistant-ui/assistant-ui/pull/12038) [`4f94b27`](https://github.com/assistant-ui/assistant-ui/commit/4f94b272d72a87cc0a25bacc57923bdbb4ab2c83) - fix(react-langgraph): show a spoken reply's transcript while it streams, and keep it when the run is stopped ([@maksimgm](https://github.com/maksimgm))
+- Updated dependencies [[`32b1bad`](https://github.com/assistant-ui/assistant-ui/commit/32b1badbf644fda0f267c254a7702a1fa63853c2)]:
+  - assistant-stream@0.3.67
+
 ## 0.14.48
 
 ### Patch Changes

@@ -1,5 +1,14 @@
 # @assistant-ui/react-a2a
 
+## 0.2.64
+
+### Patch Changes
+
+- [#12007](https://github.com/assistant-ui/assistant-ui/pull/12007) [`c8fcaf1`](https://github.com/assistant-ui/assistant-ui/commit/c8fcaf1661a95cd2ee558f2839f2e03d360b4127) - keep the conversation context when an agent replies with a message instead of a task. ([@dante01yoon](https://github.com/dante01yoon))
+- Updated dependencies [[`f39f66d`](https://github.com/assistant-ui/assistant-ui/commit/f39f66de882ff170bb4d7306a0e39fa885cd61cd), [`32b1bad`](https://github.com/assistant-ui/assistant-ui/commit/32b1badbf644fda0f267c254a7702a1fa63853c2)]:
+  - @assistant-ui/generative-ui@0.0.22
+  - assistant-stream@0.3.67
+
 ## 0.2.63
 
 ### Patch Changes

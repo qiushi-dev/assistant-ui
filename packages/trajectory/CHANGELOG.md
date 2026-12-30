@@ -1,5 +1,11 @@
 # @assistant-ui/trajectory
 
+## 0.1.8
+
+### Patch Changes
+
+- [#11987](https://github.com/assistant-ui/assistant-ui/pull/11987) [`048dddf`](https://github.com/assistant-ui/assistant-ui/commit/048dddf76581dc58bd675ca6a69b0f9e08e4e894) - fix(trajectory): reset transcript turn state when switching runs ([@greglum](https://github.com/greglum))
+
 ## 0.1.7
 
 ### Patch Changes
